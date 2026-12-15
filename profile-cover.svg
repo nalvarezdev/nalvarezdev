@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Nicolás — personal GitHub profile cover</title>
+  <desc id="desc">An editorial-style cover in warm ivory, charcoal and orange, featuring Nicolás, his web development focus and two project names.</desc>
+  <rect width="1280" height="360" fill="#F1EEE6"/>
+
+  <!-- Subtle print-grid and crop marks -->
+  <g stroke="#DCD7CC" stroke-width="1" opacity="0.72">
+    <path d="M40 0V360 M80 0V360 M120 0V360 M160 0V360 M200 0V360 M240 0V360 M280 0V360 M320 0V360 M360 0V360 M400 0V360 M440 0V360 M480 0V360 M520 0V360 M560 0V360 M600 0V360 M640 0V360 M680 0V360 M720 0V360 M760 0V360 M800 0V360 M840 0V360 M880 0V360 M920 0V360 M960 0V360 M1000 0V360 M1040 0V360 M1080 0V360 M1120 0V360 M1160 0V360 M1200 0V360 M1240 0V360"/>
+  </g>
+  <g stroke="#171817" stroke-width="1.5" fill="none" opacity="0.65">
+    <path d="M30 30h18 M30 30v18 M1250 30h-18 M1250 30v18 M30 330h18 M30 330v-18 M1250 330h-18 M1250 330v-18"/>
+  </g>
+
+  <!-- Masthead -->
+  <text x="64" y="48" fill="#171817" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.6">N/ALVAREZ</text>
+  <text x="210" y="48" fill="#77746D" font-family="Courier New, monospace" font-size="12" letter-spacing="1.1">PERSONAL REPOSITORY</text>
+  <rect x="1034" y="27" width="182" height="30" rx="15" fill="#C8E56A"/>
+  <circle cx="1052" cy="42" r="4" fill="#171817"/>
+  <text x="1065" y="46" fill="#171817" font-family="Courier New, monospace" font-size="11" font-weight="700" letter-spacing="0.8">IN PROGRESS</text>
+  <path d="M64 70H1216" stroke="#171817" stroke-width="1.4"/>
+
+  <!-- Left editorial identity -->
+  <text x="66" y="111" fill="#E85B3A" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.4">01 — THE PERSON</text>
+  <text x="58" y="220" fill="#171817" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-8">Nicolás</text>
+  <rect x="66" y="239" width="72" height="8" fill="#E85B3A"/>
+  <text x="66" y="286" fill="#171817" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.8">I learn by making things that work.</text>
+  <text x="67" y="316" fill="#69665F" font-family="Courier New, monospace" font-size="11" letter-spacing="1.05">WEB APPLICATION DEVELOPMENT  /  SEVILLE, ES</text>
+
+  <!-- Project index panel -->
+  <rect x="845" y="91" width="371" height="218" fill="#171817"/>
+  <rect x="845" y="91" width="9" height="218" fill="#E85B3A"/>
+  <text x="877" y="122" fill="#C8E56A" font-family="Courier New, monospace" font-size="11" font-weight="700" letter-spacing="1.5">A SMALL INDEX OF WHAT I BUILD</text>
+  <path d="M877 139H1185" stroke="#484943" stroke-width="1"/>
+  <text x="878" y="174" fill="#8E9189" font-family="Courier New, monospace" font-size="12">01</text>
+  <text x="915" y="174" fill="#F1EEE6" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Personal Portfolio</text>
+  <text x="915" y="194" fill="#A8AAA2" font-family="Courier New, monospace" font-size="10">MY WORK, IN ONE PLACE</text>
+  <path d="M877 210H1185" stroke="#484943" stroke-width="1"/>
+  <text x="878" y="245" fill="#8E9189" font-family="Courier New, monospace" font-size="12">02</text>
+  <text x="915" y="245" fill="#F1EEE6" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">MomentumBaby</text>
+  <text x="915" y="265" fill="#A8AAA2" font-family="Courier New, monospace" font-size="10">A SMALL INTERACTIVE APP</text>
+  <rect x="1151" y="281" width="34" height="12" fill="#C8E56A"/>
+  <path d="M1162 287h12" stroke="#171817" stroke-width="2"/>
+
+  <!-- Footer strip -->
+  <path d="M64 339H1216" stroke="#171817" stroke-width="1.2"/>
+  <text x="66" y="353" fill="#69665F" font-family="Courier New, monospace" font-size="9.5" letter-spacing="1">HTML5  /  CSS3  /  JAVASCRIPT  /  JAVA</text>
+  <text x="1216" y="353" text-anchor="end" fill="#69665F" font-family="Courier New, monospace" font-size="9.5" letter-spacing="1">FIELD NOTES  —  VOL. 01</text>
+</svg>
